@@ -5,4 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Anna — périodes (Tous les 3\, Paris\, Corenc)
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:p-2026-12-24-2026-12-26-Tous_les_3-Corenc@ou-est-anna
+DTSTAMP:20261110T190746Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261227
+SUMMARY:Anna avec Marie et Raph
+LOCATION:Corenc
+DESCRIPTION:Jeudi 24 décembre : Vacances de Noël\nVendredi 25 décembre :
+  Vacances de Noël · Noël (férié)\nSamedi 26 décembre : Vacances de 
+ Noël
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
