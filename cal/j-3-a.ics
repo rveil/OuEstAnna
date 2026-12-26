@@ -7,7 +7,7 @@ X-WR-CALNAME:Anna — trajets (Tous les 3\, Autres)
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:t-2026-10-18-Aller-Corenc-Presqu__le_de_Gien@ou-est-anna
-DTSTAMP:20261110T190746Z
+DTSTAMP:20261226T085730Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Anna avec Marie et Raph : Corenc → Presqu'île de Gien
@@ -16,13 +16,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-2026-10-21-Transit-Presqu__le_de_Gien-Saint-R_my@ou-est-anna
-DTSTAMP:20261110T190746Z
+DTSTAMP:20261226T085730Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261023
 SUMMARY:Anna avec Marie et Raph puis Raph : Presqu'île de Gien → Saint-R
  émy
 DESCRIPTION:Transit · Passation : Tous les 3 → Raph\nDépart possible le
   mercredi 21 octobre ou le jeudi 22 octobre.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-2026-12-26-Aller-Corenc-Saint-R_my@ou-est-anna
+DTSTAMP:20261226T085730Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Anna avec Marie et Raph : Corenc → Saint-Rémy
+DESCRIPTION:Aller
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
